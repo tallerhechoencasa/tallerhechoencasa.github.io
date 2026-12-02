@@ -72,8 +72,8 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
   .shift { border-left: 6px solid var(--yel); padding: 4px 0 4px 16px; margin-top: 18px; font-weight: 600; }
 
   .chips { display: grid; gap: 10px; margin-top: 8px; }
-  .chip { display: flex; align-items: center; gap: 14px; background: #fff; border: 3px solid transparent; border-radius: 10px; padding: 8px; cursor: pointer;
-          font: 600 17px "Poppins", sans-serif; color: var(--ink); text-align: left; box-shadow: 0 3px 10px rgba(30,20,16,.1); }
+  .chip { display: flex; width: 100%; align-items: center; gap: 14px; background: #fff; border: 3px solid transparent; border-radius: 10px; padding: 8px; cursor: pointer;
+          font: 600 17px "Poppins", sans-serif; color: var(--ink); text-align: left; box-shadow: 0 3px 10px rgba(30,20,16,.12); background: var(--paper); }
   .chip img { width: 64px; height: 64px; object-fit: cover; border-radius: 6px; }
   .chip[aria-pressed="true"] { border-color: var(--red); }
   .answer { display: none; margin-top: 14px; background: var(--yel); padding: 14px 16px; border-radius: 8px; }
@@ -112,6 +112,17 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
   details[open] summary::after { content: "–"; }
   details p { padding: 0 18px 16px; }
 
+  .testis { display: grid; gap: 14px; }
+  .testi { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 14px rgba(30,20,16,.1); }
+  .testi img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+  .testi p { padding: 12px 16px 4px; font-size: 16px; }
+  .testi small { display: block; padding: 0 16px 14px; font-size: 13px; opacity: .65; }
+  .inside { border: 6px solid var(--ink); box-shadow: 10px 10px 0 var(--yel); background: #000; margin: 6px 0 22px; }
+  .inside video { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+  .anchor { font-size: 15px; margin-bottom: 4px; }
+  .anchor s { opacity: .7; }
+  .xmas { display: none; margin: 18px auto 0; max-width: 440px; background: var(--ink); color: var(--yel); border-radius: 8px; padding: 12px 16px; font-weight: 700; text-align: center; }
+  .xmas.on { display: block; }
   .recap { background: #fff; border-radius: 10px; padding: 18px 20px; margin: 18px 0 24px; text-align: left; }
   footer { padding: 30px 0 110px; font-size: 13px; opacity: .7; text-align: center; }
   .sticky { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
@@ -154,6 +165,22 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
     </div>
   </section>
 
+  <!-- PROVA SOCIAL: mensagens reais do grupo de alumnas (nomes e telefones removidos) -->
+  <section>
+    <div class="wrap">
+      <h2>Lo que comparten las alumnas en su <em>grupo</em></h2>
+      <div class="testis">
+        <div class="testi"><img src="img/t2.jpg" alt="Vela con forma de cupcake de fresa" loading="lazy"><p>"Mi primera velita tipo postre."</p><small>Alumna de México</small></div>
+        <div class="testi"><img src="img/t1.jpg" alt="Bouquet de flores hecho con velas" loading="lazy"><p>"Mi primer bouquette de flores en velas 😍❤️"</p><small>Alumna del curso</small></div>
+        <div class="testi"><img src="img/t4.jpg" alt="Velas con forma de postres en copas" loading="lazy"><p>"Mi enfoque ha sido más por las velas tipo postre… me enamoré de estas velas."</p><small>Alumna de Estados Unidos</small></div>
+        <div class="testi"><img src="img/t3.jpg" alt="Velas con forma de rosas amarillas y margaritas" loading="lazy"><p>"Les muestro las velas que he estado haciendo, aún no le coloco los pabilos porque estoy haciendo pruebas de quemado."</p><small>Alumna de México</small></div>
+        <div class="testi"><img src="img/t5.jpg" alt="Jabones de carbón activado y de menta" loading="lazy"><p>"Miren mis jabones de carbón activado y de menta y eucalipto."</p><small>Alumna de Ecuador</small></div>
+        <div class="testi"><img src="img/t6.jpg" alt="Jabones de avena y miel" loading="lazy"><p>"Les comparto mi segundo proyecto: jabón de avena y miel."</p><small>Alumna de Estados Unidos</small></div>
+      </div>
+      <p class="note">Mensajes reales del grupo de WhatsApp de alumnas. Quitamos nombres y teléfonos para cuidar su privacidad.</p>
+    </div>
+  </section>
+
   <!-- 3. VENDA DESAFIADORA: aquecimento → nova visão → peso → impacto → jeito novo -->
   <section>
     <div class="wrap">
@@ -170,8 +197,18 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
     </div>
   </section>
 
-  <!-- 4. MICRO-COMPROMISSO (coerência): a pessoa escolhe o que quer fazer -->
+  <!-- AUTORIDADE + POSSE: a aula de verdade -->
   <section class="alt">
+    <div class="wrap">
+      <h2>Así se ve una clase <em>por dentro</em></h2>
+      <div class="inside"><video src="img/dentro.mp4" poster="img/dentro.jpg" autoplay muted loop playsinline preload="none"></video></div>
+      <p>La profesora prepara cada vela frente a la cámara, con los materiales sobre la mesa, y explica cuánto usar y a qué temperatura. Tú pausas, repites y sigues el PDF de la clase.</p>
+      <p>Y no aprendes sola: entras a una comunidad de alumnas donde comparten sus velas y resuelven dudas, con soporte durante 12 meses.</p>
+    </div>
+  </section>
+
+  <!-- 4. MICRO-COMPROMISSO (coerência): a pessoa escolhe o que quer fazer -->
+  <section>
     <div class="wrap">
       <h2>¿Qué te gustaría hacer <em>primero</em>?</h2>
       <div class="chips">
@@ -200,9 +237,10 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
         <li><b>Certificado</b>Al terminar.</li>
       </ul>
       <div class="price">
-        Todo en un solo pago
+        <div class="anchor">En Estados Unidos este mismo curso se vende a <s>US$70</s></div>
+        Precio para Latinoamérica, en un solo pago
         <div class="n">US$37,50</div>
-        <small>En la página de pago verás el valor en tu moneda. Lo pagas una vez y el acceso es tuyo para siempre.</small>
+        <small>Son menos de US$0,11 por día durante el primer año, y el acceso sigue siendo tuyo después. En la página de pago verás el valor en tu moneda.</small>
       </div>
       <a class="btn cta" href="https://go.hotmart.com/V108740777C?ap=e9cb" style="margin-top:20px">Quiero mi acceso<small>Pago seguro por Hotmart</small></a>
     </div>
@@ -226,6 +264,7 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
       <h2>Imagina el 24 de diciembre</h2>
       <p>Pones sobre la mesa una vela con forma de pastel de chocolate. Alguien intenta probarla. Y cuando dices "la hice yo", nadie te cree.</p>
       <p>Si quieres regalar velas hechas por ti en estas fiestas, empezar esta semana te deja tiempo para practicar antes de Navidad.</p>
+      <div class="xmas" data-xmas></div>
     </div>
   </section>
 
@@ -288,6 +327,7 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
       </div>
       <a class="btn cta" href="https://go.hotmart.com/V108740777C?ap=e9cb">Sí, quiero empezar<small>US$37,50 · pago único</small></a>
       <p class="trust">Y si no es para ti, está bien. Tienes 7 días para cambiar de idea.</p>
+      <div class="xmas" data-xmas></div>
     </div>
   </section>
 </main>
@@ -311,6 +351,10 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
     document.querySelectorAll('.answer').forEach(a => a.classList.toggle('on', a.id === 'a-' + c.dataset.k));
     if (window.fbq) fbq('trackCustom', 'EligioInteres', {interes: c.dataset.k});
   }));
+
+  // Contagem regressiva REAL até o Natal; some sozinha depois do dia 25
+  (() => { const now = new Date(), xmas = new Date(now.getFullYear(), 11, 25), d = Math.ceil((xmas - now) / 864e5);
+    if (d >= 1 && d <= 40) document.querySelectorAll('[data-xmas]').forEach(el => { el.textContent = '🎄 Faltan ' + d + (d === 1 ? ' día' : ' días') + ' para Navidad'; el.classList.add('on'); }); })();
 
   // Clique no botão de compra (InitiateCheckout fica por conta da Hotmart)
   document.querySelectorAll('.cta').forEach(a => a.addEventListener('click', () => { if (window.fbq) fbq('trackCustom', 'CliqueCheckout'); }));
