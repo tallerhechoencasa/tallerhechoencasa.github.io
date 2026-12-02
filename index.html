@@ -48,8 +48,12 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
   .hero { padding: 16px 0 34px; text-align: center; }
   .stars { display: inline-flex; gap: 8px; align-items: center; font-size: 14px; font-weight: 600; margin: 14px 0 20px; }
   .stars b { color: #e0a100; letter-spacing: 2px; font-size: 17px; }
-  .video { position: relative; width: 100%; max-width: 250px; margin: 0 auto 24px; border: 6px solid var(--ink); box-shadow: 10px 10px 0 var(--yel); background: #000; aspect-ratio: 9/16; }
+  .video { position: relative; width: 100%; max-width: 320px; margin: 0 auto 24px; border: 6px solid var(--ink); box-shadow: 10px 10px 0 var(--yel); background: #000; aspect-ratio: 9/16; }
   .video video { width: 100%; height: 100%; object-fit: cover; }
+  .play { position: absolute; inset: 0; border: 0; background: rgba(30,20,16,.25); cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: #fff; font: 700 17px "Poppins", sans-serif; }
+  .play span.ic { width: 84px; height: 84px; border-radius: 50%; background: var(--red); box-shadow: 0 6px 0 var(--ink); display: flex; align-items: center; justify-content: center; font-size: 34px; padding-left: 6px; }
+  .play.off { display: none; }
+  .vlabel { font-size: 14px; margin: -8px 0 18px; opacity: .8; }
 
   .btn { display: block; width: 100%; max-width: 440px; margin: 0 auto; background: var(--red); color: #fff; text-decoration: none; border: 0; cursor: pointer;
          font: 700 19px "Poppins", sans-serif; text-align: center; padding: 18px 20px; border-radius: 6px; box-shadow: 0 6px 0 var(--ink); transition: transform .1s, box-shadow .1s; }
@@ -143,8 +147,10 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
     <p class="lead">Curso online de velas y jabones artesanales, paso a paso y desde cero, con las cantidades y temperaturas exactas de cada clase.</p>
     <div class="stars"><b>★★★★★</b> 4,9 de 5 en Hotmart · 284 reseñas</div>
     <div class="video">
-      <video src="img/video.mp4" poster="img/poster.jpg" autoplay muted loop playsinline controls preload="metadata"></video>
+      <video id="vsl" src="img/vsl.mp4" poster="img/vsl_poster.jpg" playsinline preload="none"></video>
+      <button class="play" id="playbtn" aria-label="Ver el video"><span class="ic">▶</span>Mira el video</button>
     </div>
+    <p class="vlabel">🔊 Video de 2 minutos · activa el sonido</p>
     <a class="btn cta" href="https://go.hotmart.com/V108740777C?ap=e9cb">Quiero aprender a hacerlas<small>Ver el curso y el acceso</small></a>
     <p class="trust">🔒 Pago seguro por Hotmart · Garantía de 7 días</p>
   </div>
@@ -177,7 +183,7 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
         <div class="testi"><img src="img/t5.jpg" alt="Jabones de carbón activado y de menta" loading="lazy"><p>"Miren mis jabones de carbón activado y de menta y eucalipto."</p><small>Alumna de Ecuador</small></div>
         <div class="testi"><img src="img/t6.jpg" alt="Jabones de avena y miel" loading="lazy"><p>"Les comparto mi segundo proyecto: jabón de avena y miel."</p><small>Alumna de Estados Unidos</small></div>
       </div>
-      <p class="note">Mensajes reales del grupo de WhatsApp de alumnas. Quitamos nombres y teléfonos para cuidar su privacidad.</p>
+      <p class="note">Mensajes reales del grupo de WhatsApp de alumnas. Quitamos nombres y teléfonos para cuidar su privacidad. Los resultados dependen de la práctica de cada persona.</p>
     </div>
   </section>
 
@@ -334,7 +340,8 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
 
 <footer class="wrap">
   Taller Hecho en Casa · @tallerhechoencasa<br>
-  Somos afiliados: recomendamos este curso y recibimos una comisión si lo compras, sin costo extra para ti. El curso es creado y entregado por su productor a través de Hotmart. Calificación consultada en Hotmart en diciembre de 2026.
+  Somos afiliados: recomendamos este curso y recibimos una comisión si lo compras, sin costo extra para ti. El curso es creado y entregado por su productor a través de Hotmart. Calificación consultada en Hotmart en diciembre de 2026. La narración del video fue generada con inteligencia artificial.<br>
+  <a href="privacidad.html" style="color:inherit">Política de privacidad</a> · <a href="terminos.html" style="color:inherit">Términos de uso</a>
 </footer>
 
 <div class="sticky" id="sticky"><a class="btn cta" href="https://go.hotmart.com/V108740777C?ap=e9cb">Quiero aprender a hacerlas</a></div>
@@ -355,6 +362,11 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
   // Contagem regressiva REAL até o Natal; some sozinha depois do dia 25
   (() => { const now = new Date(), xmas = new Date(now.getFullYear(), 11, 25), d = Math.ceil((xmas - now) / 864e5);
     if (d >= 1 && d <= 40) document.querySelectorAll('[data-xmas]').forEach(el => { el.textContent = '🎄 Faltan ' + d + (d === 1 ? ' día' : ' días') + ' para Navidad'; el.classList.add('on'); }); })();
+
+  // VSL: só toca quando a pessoa clica (sem autoplay) + evento no pixel
+  const vsl = document.getElementById('vsl'), pb = document.getElementById('playbtn');
+  pb.addEventListener('click', () => { pb.classList.add('off'); vsl.controls = true; vsl.play(); if (window.fbq) fbq('trackCustom', 'VSLPlay'); });
+  vsl.addEventListener('ended', () => { if (window.fbq) fbq('trackCustom', 'VSLFim'); });
 
   // Clique no botão de compra (InitiateCheckout fica por conta da Hotmart)
   document.querySelectorAll('.cta').forEach(a => a.addEventListener('click', () => { if (window.fbq) fbq('trackCustom', 'CliqueCheckout'); }));
