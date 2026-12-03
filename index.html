@@ -53,6 +53,12 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
   .play { position: absolute; inset: 0; border: 0; background: rgba(30,20,16,.25); cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: #fff; font: 700 17px "Poppins", sans-serif; }
   .play span.ic { width: 84px; height: 84px; border-radius: 50%; background: var(--red); box-shadow: 0 6px 0 var(--ink); display: flex; align-items: center; justify-content: center; font-size: 34px; padding-left: 6px; }
   .play.off { display: none; }
+  /* vídeo já rodando sem som: a camada fica transparente e o convite aparece embaixo */
+  .play.mudo { background: transparent; justify-content: flex-start; padding-top: 14px; }
+  .play.mudo span.ic { width: auto; height: auto; padding: 10px 18px; border-radius: 999px; font-size: 16px; gap: 6px; animation: pulsa 1.6s ease-in-out infinite; }
+  .play.mudo { font-size: 0; }
+  .play.mudo span.ic::after { content: "Toca para escuchar"; font: 700 16px "Poppins", sans-serif; color: #fff; }
+  @keyframes pulsa { 50% { transform: scale(1.06); } }
   .vlabel { font-size: 14px; margin: -8px 0 18px; opacity: .8; }
 
   .btn { display: block; width: 100%; max-width: 440px; margin: 0 auto; background: var(--red); color: #fff; text-decoration: none; border: 0; cursor: pointer;
@@ -147,8 +153,8 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
     <p class="lead">Curso online de velas y jabones artesanales, paso a paso y desde cero, con las cantidades y temperaturas exactas de cada clase.</p>
     <div class="stars"><b>★★★★★</b> 4,9 de 5 en Hotmart · 284 reseñas</div>
     <div class="video">
-      <video id="vsl" src="img/vsl.mp4" poster="img/vsl_poster.jpg" playsinline preload="none"></video>
-      <button class="play" id="playbtn" aria-label="Ver el video"><span class="ic">▶</span>Mira el video</button>
+      <video id="vsl" src="img/vsl.mp4" poster="img/vsl_poster.jpg" playsinline muted autoplay preload="metadata"></video>
+      <button class="play mudo" id="playbtn" aria-label="Activar el sonido y ver desde el inicio"><span class="ic">🔊</span>Toca para escuchar</button>
     </div>
     <p class="vlabel">🔊 Video de 2 minutos · activa el sonido</p>
     <a class="btn cta" href="https://go.hotmart.com/V108740777C?ap=e9cb">Quiero aprender a hacerlas<small>Ver el curso y el acceso</small></a>
@@ -363,10 +369,11 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
   (() => { const now = new Date(), xmas = new Date(now.getFullYear(), 11, 25), d = Math.ceil((xmas - now) / 864e5);
     if (d >= 1 && d <= 40) document.querySelectorAll('[data-xmas]').forEach(el => { el.textContent = '🎄 Faltan ' + d + (d === 1 ? ' día' : ' días') + ' para Navidad'; el.classList.add('on'); }); })();
 
-  // VSL: só toca quando a pessoa clica (sem autoplay) + evento no pixel
+  // VSL: começa sozinho SEM som (a pessoa já vê os textos na tela); ao tocar, volta ao início com som + evento no pixel
   const vsl = document.getElementById('vsl'), pb = document.getElementById('playbtn');
-  pb.addEventListener('click', () => { pb.classList.add('off'); vsl.controls = true; vsl.play(); if (window.fbq) fbq('trackCustom', 'VSLPlay'); });
-  vsl.addEventListener('ended', () => { if (window.fbq) fbq('trackCustom', 'VSLFim'); });
+  const tentaMudo = vsl.play(); if (tentaMudo && tentaMudo.catch) tentaMudo.catch(() => { pb.classList.remove('mudo'); }); // celular em modo economia: volta ao botão de play normal
+  pb.addEventListener('click', () => { pb.classList.add('off'); vsl.muted = false; vsl.currentTime = 0; vsl.controls = true; vsl.play(); if (window.fbq) fbq('trackCustom', 'VSLPlay'); });
+  vsl.addEventListener('ended', () => { if (window.fbq && !vsl.muted) fbq('trackCustom', 'VSLFim'); });
 
   // Clique no botão de compra (InitiateCheckout fica por conta da Hotmart)
   document.querySelectorAll('.cta').forEach(a => a.addEventListener('click', () => { if (window.fbq) fbq('trackCustom', 'CliqueCheckout'); }));
