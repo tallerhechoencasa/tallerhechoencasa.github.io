@@ -373,7 +373,10 @@ fbq('track', 'ViewContent', {content_name: 'Velas y Jabones 3x1', content_catego
 
   // Repassa UTMs/fbclid do anúncio para o checkout (ajuda a atribuição)
   const qs = new URLSearchParams(location.search), pass = ['utm_source','utm_medium','utm_campaign','utm_content','fbclid'];
-  document.querySelectorAll('.cta').forEach(a => { const u = new URL(a.href); pass.forEach(k => qs.get(k) && u.searchParams.set(k, qs.get(k))); a.href = u; });
+  // sck/src: a Hotmart guarda no relatório de vendas de qual anúncio/origem veio cada venda
+  const limpa = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9_-]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 60);
+  const sck = limpa(qs.get('utm_content')) || 'organico', src = limpa(qs.get('utm_source')) || 'site';
+  document.querySelectorAll('.cta').forEach(a => { const u = new URL(a.href); pass.forEach(k => qs.get(k) && u.searchParams.set(k, qs.get(k))); u.searchParams.set('sck', sck); u.searchParams.set('src', src); a.href = u; });
 </script>
 </body>
 </html>
