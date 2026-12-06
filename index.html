@@ -511,7 +511,7 @@ footer{padding-block:72px 40px}
   new IntersectionObserver(([e]) => sb.classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < 0)).observe(first);
 
   // clique para pagar (o InitiateCheckout fica por conta da Hotmart)
-  document.querySelectorAll('.cta').forEach(a => a.addEventListener('click', () => { if (window.fbq) fbq('trackCustom', 'CliqueCheckout'); }));
+  document.querySelectorAll('.cta').forEach(a => a.addEventListener('click', () => { if (window.fbq) { fbq('trackCustom', 'CliqueCheckout'); fbq('track', 'AddToCart', {content_name: 'Recheios 2.0', value: 49.9, currency: 'BRL'}); } }));
 
   // repassa UTMs/fbclid e marca a origem da venda no relatório da Hotmart (sck/src)
   const qs = new URLSearchParams(location.search), pass = ['utm_source','utm_medium','utm_campaign','utm_content','fbclid'];
