@@ -174,7 +174,11 @@ section{padding-block:clamp(88px,12vw,180px)}
 
 /* faq */
 .faq{display:grid;grid-template-columns:4fr 8fr;gap:clamp(32px,5vw,80px);align-items:start}
-.faq h2{font-size:var(--step-head);max-width:9ch;position:sticky;top:40px}
+.faq-side{position:sticky;top:40px}
+.faq h2{font-size:var(--step-head);max-width:9ch}
+.faq-side p{margin-top:24px;font-size:var(--step-lead);line-height:1.4;max-width:24ch}
+.faq-side .btn{margin-top:28px}
+#amostras{padding-top:clamp(40px,5vw,80px)}
 .cards{width:100%}
 .card{position:relative;margin-top:-28px}
 .card:first-child{margin-top:0}
@@ -217,6 +221,30 @@ footer{padding-block:72px 40px}
 .foot{display:grid;grid-template-columns:8fr 4fr;gap:40px;margin-top:56px;font-size:var(--step-small);color:var(--muted)}
 .foot p+p{margin-top:10px}
 .foot a{color:var(--ink)}
+
+
+/* comparação */
+.vs-head{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,80px);align-items:end;margin-bottom:48px}
+.vs-head h2{font-size:var(--step-head);max-width:10ch}
+.vs-head p{font-size:var(--step-lead);line-height:1.4;max-width:40ch}
+.vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vs-col{padding:clamp(28px,4vw,48px)}
+.vs-col h3{font-size:var(--step-lead);letter-spacing:-.02em;margin-bottom:20px}
+.vs-col ul{list-style:none}
+.vs-col li{padding:10px 0 10px 34px;position:relative;font-size:var(--step-body)}
+.vs-col.free{background:var(--surface);color:var(--muted)}
+.vs-col.free li::before{content:"✕";position:absolute;left:0;font-weight:600;color:var(--muted)}
+.vs-col.paid{background:var(--t-pink)}
+.vs-col.paid li::before{content:"✓";position:absolute;left:0;font-weight:600;color:var(--accent)}
+.vs-col .btn{margin-top:28px}
+s{color:var(--muted);font-weight:400}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:40px}
+.quotes blockquote{background:rgba(255,255,255,.14);padding:24px}
+.quotes p{font-size:var(--step-lead);line-height:1.35}
+.quotes cite{display:block;margin-top:12px;font-style:normal;font-size:var(--step-small);opacity:.85}
+.guarantee{margin-top:24px;background:var(--t-mint);padding:20px 24px;font-size:var(--step-body);max-width:56ch}
+.guarantee b{font-weight:600}
+@media (max-width:860px){.vs-head,.vs-grid,.quotes{grid-template-columns:1fr}}
 
 /* entradas */
 .rise{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
@@ -281,12 +309,12 @@ footer{padding-block:72px 40px}
       </nav>
     </div>
     <div class="copy">
-      <h1>90 recheios para bolos e doces</h1>
-      <p class="sub">O e-book Recheios 2.0 da confeiteira Marrara Bortoloti: receitas com medida e ponto certo para bolo caseiro, encomenda e festa.</p>
+      <h1>Chega de recheio que desanda</h1>
+      <p class="sub">90 recheios testados pela confeiteira Marrara Bortoloti, com medida exata e o ponto explicado, para você acertar sem ficar testando.</p>
       <div class="buy">
         <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Quero os 90 recheios por R$49,90</a>
-        <p class="price-line"><b>R$49,90 à vista no Pix</b> ou 7x de R$8,16 no cartão</p>
-        <p class="fine">Acesso na hora pela Hotmart · 7 dias de garantia</p>
+        <p class="price-line"><s>R$69,90</s> <b>R$49,90 à vista no Pix</b> ou 7x de R$8,16</p>
+        <p class="fine">Menos de R$0,56 por receita · acesso na hora · 7 dias de garantia</p>
       </div>
     </div>
   </div>
@@ -304,6 +332,34 @@ footer{padding-block:72px 40px}
 </div>
 
 <main>
+
+<section class="frame vs" id="youtube">
+  <div class="vs-head rise">
+    <h2>Receita grátis sai cara</h2>
+    <p>No YouTube tem receita de graça. Mas cada vídeo usa uma medida, quase ninguém explica o ponto, e um recheio que desanda joga no lixo leite condensado, creme de leite e chocolate: facilmente uns R$30 numa tentativa errada.</p>
+  </div>
+  <div class="vs-grid">
+    <div class="vs-col free rise">
+      <h3>Vídeo solto na internet</h3>
+      <ul>
+        <li>Uma receita de cada lugar, cada uma num padrão</li>
+        <li>Ponto "no olho", difícil de repetir</li>
+        <li>Achar, assistir e anotar a cada bolo</li>
+        <li>Errou? Joga fora e compra tudo de novo</li>
+      </ul>
+    </div>
+    <div class="vs-col paid rise">
+      <h3>E-book Recheios 2.0</h3>
+      <ul>
+        <li>90 recheios no mesmo padrão, com a medida de cada ingrediente</li>
+        <li>Ponto explicado, com vídeo-aulas mostrando</li>
+        <li>Tudo num lugar só: no celular, no computador ou impresso</li>
+        <li>R$49,90 uma vez, menos que dois recheios errados</li>
+      </ul>
+      <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Quero parar de errar por R$49,90</a>
+    </div>
+  </div>
+</section>
 
 <section class="frame" id="amostras">
   <div class="spec-head rise">
@@ -369,6 +425,11 @@ footer{padding-block:72px 40px}
       <h2>Bolos de quem já fez</h2>
       <p class="stat">Na Hotmart, o e-book tem <b>nota 4,7 de 5 em 441 avaliações</b>. Abaixo, publicações de alunas no grupo da Marrara mostrando os bolos com os recheios dela.</p>
     </div>
+    <div class="quotes rise">
+      <blockquote><p>"Nunca havia feito bolos assim... ficou perfeito seguindo as dicas da Marrara."</p><cite>Priscila, aluna</cite></blockquote>
+      <blockquote><p>"Sempre tive medo de fazer e cair, mas com suas dicas o recheio fica perfeito."</p><cite>Nina, aluna</cite></blockquote>
+      <blockquote><p>"Fiz com o recheio base da Marrara, ficou maravilhoso!"</p><cite>Maria das Graças, aluna</cite></blockquote>
+    </div>
     <div class="posts">
       <figure><img src="img/aluna6.jpg" alt="Publicação de aluna: bolo com recheio de brigadeiro de Ninho e morangos" width="900" height="1100" loading="lazy"></figure>
       <figure><img src="img/aluna7.jpg" alt="Publicação de aluna: naked cake com recheio de leite Ninho" width="762" height="1280" loading="lazy"></figure>
@@ -419,9 +480,13 @@ footer{padding-block:72px 40px}
         <div class="line"><div><b>À vista no Pix ou no cartão</b><small>O acesso chega no seu e-mail, pela Hotmart</small></div><span class="v">R$49,90</span></div>
         <div class="line"><div><b>Parcelado no cartão</b><small>Também aceita boleto e PayPal</small></div><span class="v">7x R$8,16</span></div>
       </div>
-      <p class="total">Total hoje: <b>R$49,90</b> à vista</p>
+      <p class="total">De <s>R$69,90</s> por <b>R$49,90</b> à vista</p>
       <div class="buy">
         <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Comprar o e-book por R$49,90</a>
+        <div class="guarantee">
+          <b>Risco zero: 7 dias de garantia.</b> Comprou, testou e não gostou? Pede o reembolso direto na Hotmart dentro de 7 dias e recebe todo o dinheiro de volta.
+        </div>
+        <p class="pay">O Natal é dia 25: comprando agora, dá tempo de testar os recheios antes da ceia.</p>
         <p class="pay">Na tela de pagamento aparece «E-book Recheios 2.0 – Marrara Bortoloti». Lá você também pode, se quiser, adicionar outros e-books dela com desconto. Não é obrigatório.</p>
       </div>
     </div>
@@ -429,7 +494,7 @@ footer{padding-block:72px 40px}
 </section>
 
 <section class="frame faq" id="duvidas">
-  <h2 class="rise">Dúvidas</h2>
+  <div class="faq-side rise"><h2>Dúvidas</h2><p>Se o e-book não for para você, a garantia de 7 dias devolve todo o dinheiro. O risco fica com a gente, não com você.</p><a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Quero os 90 recheios</a></div>
   <div class="cards rise">
     <div class="card open"><div class="tab">Acesso</div><div class="body"><button aria-expanded="true" aria-controls="a1" id="q1">Como eu recebo o e-book?</button><div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p>Assim que o pagamento é aprovado, a Hotmart manda o acesso para o e-mail que você colocou na compra. No Pix e no cartão costuma ser na hora. Dá para ler no celular, no computador ou imprimir.</p></div></div></div></div>
     <div class="card"><div class="tab">Iniciante</div><div class="body"><button aria-expanded="false" aria-controls="a2" id="q2">Serve para quem está começando?</button><div class="ans" id="a2" role="region" aria-labelledby="q2"><div><p>Sim. Tem recheios bem simples, como os de liquidificador e os sem fogo, e outros mais elaborados para quando você pegar prática. As vídeo-aulas mostram o ponto certo.</p></div></div></div></div>
@@ -443,10 +508,10 @@ footer{padding-block:72px 40px}
 <section class="final">
   <div class="frame final-grid">
     <div class="rise">
-      <h2>O bolo começa no recheio</h2>
-      <p>90 recheios, os bônus e as vídeo-aulas por R$49,90, com 7 dias para decidir se fica.</p>
+      <h2>Seu próximo recheio no ponto</h2>
+      <p>90 recheios, os bônus e as vídeo-aulas por R$49,90, menos do que se joga fora em dois recheios errados. E com 7 dias para pedir o dinheiro de volta.</p>
       <div class="buy">
-        <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Quero os 90 recheios</a>
+        <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Garantir meus 90 recheios</a>
         <p class="fine">Pix, cartão em até 7x, boleto ou PayPal · pagamento seguro na Hotmart</p>
       </div>
     </div>
