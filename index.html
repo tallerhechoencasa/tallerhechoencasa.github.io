@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>90 recheios para bolos e doces · E-book Recheios 2.0 da Marrara Bortoloti</title>
-<meta name="description" content="E-book Recheios 2.0 da confeiteira Marrara Bortoloti: 90 recheios para bolos, tortas, bombons e sobremesas, com bônus de Mini Tortas e Chantilly. R$49,90 no Pix ou 7x no cartão. 7 dias de garantia.">
-<meta property="og:title" content="90 recheios para bolos e doces">
-<meta property="og:description" content="E-book Recheios 2.0 da Marrara Bortoloti. R$49,90 · Pix ou cartão · 7 dias de garantia.">
+<title>Chega de recheio que desanda · 90 recheios por R$49,90</title>
+<meta name="description" content="E-book Recheios 2.0 da confeiteira Marrara Bortoloti: 90 recheios com medida exata e o ponto explicado. R$49,90 no Pix ou 7x no cartão. 7 dias de garantia.">
+<meta property="og:title" content="Chega de recheio que desanda">
+<meta property="og:description" content="90 recheios com medida exata e o ponto explicado. R$49,90 · 7 dias de garantia.">
 <meta property="og:image" content="https://tallerhechoencasa.github.io/img/colheres.jpg">
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700,800&display=swap" rel="stylesheet">
 
 <!-- Meta Pixel (1123439323891123) -->
 <script>
@@ -27,561 +27,275 @@ fbq('track', 'ViewContent', {content_name: 'Recheios 2.0', content_category: 'eb
 
 <style>
 :root{
-  --bg:#f6f2f2; --surface:#ece4e4; --ink:#2b1a14; --muted:#6b574f;
-  --accent:#c8146f; --accent-ink:#ffffff;
-  --field-1:#2b1a14; --field-1-ink:#f6f2f2;
-  --t-pink:#f5cbd9; --t-mint:#c4e6df; --t-butter:#f2e19a; --t-pist:#d6e6ae;
-  --step-small:clamp(.875rem,.85rem + .1vw,.9375rem);
-  --step-body:clamp(1.0625rem,1rem + .25vw,1.1875rem);
-  --step-lead:clamp(1.25rem,1.1rem + .7vw,1.625rem);
-  --step-head:clamp(2rem,1.3rem + 3.2vw,4rem);
-  --step-hero:clamp(2.6rem,1.6rem + 4.4vw,4.6rem);
-  --m:clamp(20px,3vw,40px);
+  --bg:#fff8f3; --ink:#24140f; --muted:#5e4a42;
+  --accent:#d1106f; --accent-dark:#a90d59;
+  --hi:#ffe14d; --dark:#24140f; --mint:#d4efe8; --pink:#fbd7e4;
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:"Switzer",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-size:var(--step-body);line-height:1.5;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+body{font-family:"Switzer",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-size:clamp(1.125rem,1.05rem + .3vw,1.3rem);line-height:1.5;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1}
+h1,h2{font-weight:800;letter-spacing:-.035em;line-height:1.02}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.frame{padding-inline:var(--m);max-width:1440px;margin-inline:auto}
-section{padding-block:clamp(88px,12vw,180px)}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:clamp(18px,4vw,40px)}
+mark{background:linear-gradient(transparent 55%,var(--hi) 55%);color:inherit;padding:0 .08em}
 
-/* botões */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:var(--step-body);padding:18px 28px;border-radius:999px;transition:transform .2s var(--ease),background .2s;min-height:56px;text-align:center}
-.btn:hover{background:#a90f5d}
-.btn:active{transform:scale(.97)}
-.btn.dark{background:var(--ink);color:var(--bg)}
-.fine{font-size:var(--step-small);color:var(--muted);margin-top:14px}
+/* faixa de cima */
+.strip{background:var(--dark);color:#fff;text-align:center;font-weight:600;font-size:clamp(.95rem,.9rem + .2vw,1.05rem);padding:10px 14px}
+.strip b{color:var(--hi)}
+
+/* botão */
+.btn{display:flex;align-items:center;justify-content:center;gap:.5em;width:100%;max-width:520px;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;font-size:clamp(1.2rem,1.1rem + .5vw,1.45rem);letter-spacing:.01em;text-transform:uppercase;padding:20px 24px;border-radius:14px;min-height:68px;box-shadow:0 6px 0 var(--accent-dark);transition:transform .15s var(--ease),box-shadow .15s var(--ease);animation:pulse 2.4s var(--ease) infinite}
+.btn:hover{background:#e0157a}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--accent-dark)}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.trust{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font-size:clamp(.95rem,.9rem + .2vw,1.05rem);font-weight:600;color:var(--muted)}
+.trust span::before{content:"✓ ";color:#1a8a5a;font-weight:800}
+.stars{color:#e8a400;letter-spacing:1px}
 
 /* topo */
-.bar{display:flex;justify-content:space-between;align-items:center;padding-block:22px}
-.mark{font-weight:600;font-size:22px;letter-spacing:-.03em;text-decoration:none}
-.bar nav{display:flex;gap:24px;font-size:var(--step-small)}
-.bar nav a{text-decoration:none;color:var(--muted)}
-.bar nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(22px,4vw,56px)}
+.hero-copy,.cta-block{grid-column:1}
+.hero-img{grid-column:2;grid-row:1/3}
+.hero h1{font-size:clamp(2.35rem,1.4rem + 4vw,4.4rem)}
+.hero .sub{font-size:clamp(1.2rem,1.1rem + .5vw,1.5rem);line-height:1.35;margin-top:18px;max-width:30ch}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin:22px 0 16px}
+.price .old{font-size:1.15rem;color:var(--muted);text-decoration:line-through}
+.price .new{font-size:clamp(2.6rem,2rem + 2.6vw,3.8rem);font-weight:800;letter-spacing:-.04em;color:var(--accent);line-height:1}
+.price .inst{font-size:1.05rem;color:var(--muted);font-weight:600;width:100%}
+.hero-img{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 20px 50px rgba(36,20,15,.18)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.badge{position:absolute;left:14px;bottom:14px;background:var(--hi);color:var(--ink);font-weight:800;font-size:1.05rem;padding:10px 14px;border-radius:10px;line-height:1.15}
+.badge small{display:block;font-weight:600;font-size:.85rem}
 
-/* hero */
-.hero{display:grid;grid-template-columns:1fr 1fr;min-height:min(100svh,920px);padding:0}
-.hero-l{padding:0 var(--m) 56px;display:flex;flex-direction:column}
-.hero-l .copy{margin-top:clamp(32px,7vh,96px);max-width:620px}
-.hero h1{font-size:var(--step-hero)}
-.hero .sub{font-size:var(--step-lead);line-height:1.35;margin-top:36px;max-width:30ch}
-.hero .buy{margin-top:40px}
-.price-line{font-size:var(--step-body);margin-top:16px}
-.price-line b{font-weight:600}
-.hero-r{background:var(--surface);overflow:hidden;position:relative}
-.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(0,1fr);gap:12px;padding:12px;height:100%;width:118%}
-.tile{margin:0;overflow:hidden;position:relative}
-.tile img{width:100%;height:100%;object-fit:cover}
-.tile.big{grid-column:span 2;grid-row:span 2}
-.tile.pink{background:var(--t-pink)}.tile.mint{background:var(--t-mint)}.tile.butter{background:var(--t-butter)}.tile.pist{background:var(--t-pist)}
-.shutter{animation:shut 1.1s var(--ease) both}
-.shutter img{animation:settle 1.4s var(--ease) both}
-@keyframes shut{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
-@keyframes settle{from{transform:scale(1.12)}to{transform:none}}
+/* conta */
+.math{background:var(--dark);color:#fff;padding-block:clamp(44px,6vw,80px);text-align:center}
+.math h2{font-size:clamp(1.8rem,1.2rem + 2.6vw,3rem);max-width:22ch;margin-inline:auto}
+.math h2 em{font-style:normal;color:var(--hi)}
+.math p{margin:18px auto 0;max-width:46ch;color:rgba(255,255,255,.85)}
+.math .row{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;max-width:720px;margin:34px auto 0}
+.math .box{background:rgba(255,255,255,.08);border-radius:14px;padding:20px 14px}
+.math .box b{display:block;font-size:clamp(2rem,1.5rem + 2vw,3rem);font-weight:800;letter-spacing:-.03em;line-height:1}
+.math .box.good b{color:var(--hi)}
+.math .box span{font-size:1rem;color:rgba(255,255,255,.8)}
+.math .vs{font-weight:800;font-size:1.4rem;color:rgba(255,255,255,.6)}
 
-/* amostras */
-.spec-head{display:grid;grid-template-columns:3fr 9fr;gap:32px;align-items:end;margin-bottom:48px}
-.spec-head h2{font-size:var(--step-head)}
-.spec-head p{max-width:46ch}
-.specimens{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.spec figure{margin:0}
-.spec .pic{aspect-ratio:4/5;overflow:hidden;display:flex;align-items:center;justify-content:center}
-.spec .pic img{width:86%;height:86%;object-fit:cover;mix-blend-mode:multiply;transition:transform .5s var(--ease)}
-.spec:hover .pic img{transform:scale(1.04)}
-.spec.big{grid-column:span 2;grid-row:span 2}
-.spec.big .pic{aspect-ratio:auto;height:calc(100% - 64px)}
-.spec figcaption{display:flex;justify-content:space-between;gap:12px;padding-top:12px;font-size:var(--step-small)}
-.spec figcaption b{font-weight:500;font-size:var(--step-body);color:var(--ink)}
-.spec figcaption span{color:var(--muted);text-align:right}
-
-/* quiz */
-.quiz{background:var(--field-1);color:var(--field-1-ink)}
-.quiz-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,96px)}
-.quiz h2{font-size:var(--step-head);max-width:11ch}
-.quiz .lead{font-size:var(--step-lead);line-height:1.35;margin-top:28px;max-width:28ch}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
-.chip{font:inherit;font-size:var(--step-small);font-weight:500;background:#43302a;color:var(--field-1-ink);border:0;padding:12px 18px;border-radius:999px;cursor:pointer;transition:background .2s,box-shadow .2s,transform .15s}
-.chip:hover{background:#5a433b}
-.chip:active{transform:scale(.96)}
-.chip[aria-pressed="true"]{background:var(--accent);color:#fff}
-.result h3{font-size:var(--step-lead);letter-spacing:-.02em;font-weight:600;margin-bottom:18px}
-.result ul{list-style:none;columns:2;column-gap:40px}
-.result li{padding:7px 0;break-inside:avoid;font-size:var(--step-body)}
-.result li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--t-pink);margin-right:12px;vertical-align:middle}
-.result .note{margin-top:24px;color:rgba(248,243,240,.75);font-size:var(--step-small)}
-
-/* o que vem */
-.menu-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:40px;margin-top:96px}
-.menu-head:first-of-type{margin-top:0}
-.menu-head h2,.menu-head h3{font-size:clamp(2rem,1.4rem + 2.4vw,3.2rem)}
-.menu-head span{font-size:var(--step-body);color:var(--muted)}
-.items{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;row-gap:36px;list-style:none}
-.item{display:grid;grid-template-columns:72px 1fr;gap:20px;align-items:start}
-.item img{width:72px;height:72px;object-fit:cover;border-radius:50%}
-.item .row{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
-.item b{font-weight:600;font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem)}
-.item .tag{font-size:var(--step-small);color:var(--accent);font-weight:500;white-space:nowrap}
-.item p{font-size:var(--step-body);color:var(--muted);max-width:42ch;margin-top:4px}
-.recipe-wall{margin-top:56px;font-size:var(--step-body);line-height:1.9;color:var(--ink);max-width:none}
-.recipe-wall span{white-space:nowrap}
+/* o que leva */
+.get{padding-block:clamp(48px,7vw,96px)}
+.get h2{font-size:clamp(2rem,1.3rem + 2.8vw,3.2rem);text-align:center}
+.get .lead{text-align:center;color:var(--muted);margin-top:10px}
+.list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:34px auto 0;max-width:960px}
+.list li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 0 rgba(36,20,15,.06)}
+.list li::before{content:"✓";display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:1.3rem}
+.list b{display:block;font-weight:700}
+.list span{color:var(--muted);font-size:1.02rem}
+.list .tag{display:inline-block;background:var(--hi);color:var(--ink);font-size:.8rem;font-weight:800;text-transform:uppercase;padding:2px 8px;border-radius:6px;margin-left:6px;vertical-align:2px}
+.center{display:flex;flex-direction:column;align-items:center;margin-top:36px;text-align:center}
+.center .trust{justify-content:center}
 
 /* prova */
-.proof{background:var(--accent);color:#fff;overflow:hidden;padding-bottom:0}
-.proof-top{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:end;margin-bottom:56px}
-.proof h2{font-size:var(--step-head);max-width:12ch}
-.proof .stat{font-size:var(--step-lead);line-height:1.35;max-width:34ch}
-.proof .stat b{font-weight:600}
-.posts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:start}
-.posts::-webkit-scrollbar{display:none}
-.posts figure{margin:0;background:#fff;aspect-ratio:3/4;overflow:hidden}
+.proof{background:var(--pink);padding-block:clamp(48px,7vw,96px)}
+.proof h2{font-size:clamp(2rem,1.3rem + 2.8vw,3.2rem);text-align:center}
+.proof .lead{text-align:center;margin-top:10px;font-weight:600}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+.quotes blockquote{background:#fff;border-radius:14px;padding:22px}
+.quotes p{font-size:1.15rem;line-height:1.4;font-weight:500}
+.quotes cite{display:block;margin-top:10px;font-style:normal;font-size:.95rem;color:var(--muted)}
+.quotes .stars{display:block;margin-bottom:8px}
+.posts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.posts figure{margin:0;border-radius:12px;overflow:hidden;aspect-ratio:3/4;background:#fff}
 .posts img{width:100%;height:100%;object-fit:cover;object-position:top}
-.posts figure:nth-child(2n){margin-top:48px}
-.proof .cap{font-size:var(--step-small);color:rgba(255,255,255,.9);margin-top:24px;padding-bottom:clamp(72px,9vw,140px)}
+.proof .cap{font-size:.9rem;color:var(--muted);text-align:center;margin-top:14px}
 
-/* quem ensina */
-.who{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,96px);align-items:center}
-.who .ph{aspect-ratio:1;overflow:hidden;background:var(--t-mint)}
-.who .ph video{width:100%;height:100%;object-fit:cover;display:block}
-.who h2{font-size:var(--step-head);max-width:13ch}
-.who p{margin-top:24px;max-width:52ch}
-.who .facts{margin-top:32px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.who .facts b{display:block;font-size:var(--step-head);letter-spacing:-.04em;font-weight:600;line-height:1}
-.who .facts span{font-size:var(--step-small);color:var(--muted)}
+/* garantia */
+.guar{padding-block:clamp(48px,7vw,96px)}
+.guar-box{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,44px);align-items:center;background:var(--mint);border-radius:20px;padding:clamp(24px,4vw,48px);max-width:920px;margin-inline:auto}
+.seal{width:clamp(110px,16vw,160px);aspect-ratio:1;border-radius:50%;background:#1a8a5a;color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;line-height:1;border:6px dashed rgba(255,255,255,.55)}
+.seal b{display:block;font-size:clamp(2.6rem,2rem + 2vw,3.6rem)}
+.seal span{font-size:.9rem;text-transform:uppercase;letter-spacing:.04em}
+.guar h2{font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem)}
+.guar p{margin-top:12px;max-width:46ch}
 
-/* preço */
-.pricing{background:var(--surface)}
-.faq{padding-top:clamp(72px,8vw,120px)}
-.final{padding-block:clamp(72px,9vw,140px)}
-.price-grid{display:grid;grid-template-columns:4fr 8fr;gap:clamp(32px,6vw,96px)}
-.price-grid h2{font-size:var(--step-head);max-width:9ch}
-.price-grid .ph{margin-top:36px;aspect-ratio:4/5;overflow:hidden}
-.price-grid .ph img{width:100%;height:100%;object-fit:cover}
-.group{margin-top:48px}
-.group:first-child{margin-top:0}
-.group h3{font-size:clamp(1.25rem,1.1rem + .6vw,1.5rem);font-weight:500;letter-spacing:-.02em;margin-bottom:20px}
-.line{display:flex;justify-content:space-between;gap:24px;padding:11px 0}
-.line b{font-weight:500;font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem)}
-.line .v{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem)}
-.line small{display:block;font-size:var(--step-body);color:var(--muted);max-width:40ch;margin-top:2px}
-.total{margin-top:28px;font-size:var(--step-lead)}
-.total b{font-weight:600}
-.pricing .buy{margin-top:36px}
-.pay{margin-top:14px;font-size:var(--step-small);color:var(--muted)}
+/* final */
+.final{background:var(--dark);color:#fff;padding-block:clamp(52px,7vw,100px);text-align:center}
+.final h2{font-size:clamp(2.1rem,1.4rem + 3vw,3.6rem);max-width:18ch;margin-inline:auto}
+.final .price{justify-content:center;margin-top:26px}
+.final .price .old,.final .price .inst{color:rgba(255,255,255,.7)}
+.final .price .new{color:var(--hi)}
+.final .btn{margin-inline:auto}
+.final .trust{justify-content:center;color:rgba(255,255,255,.8)}
 
-/* faq */
-.faq{display:grid;grid-template-columns:4fr 8fr;gap:clamp(32px,5vw,80px);align-items:start}
-.faq-side{position:sticky;top:40px}
-.faq h2{font-size:var(--step-head);max-width:9ch}
-.faq-side p{margin-top:24px;font-size:var(--step-lead);line-height:1.4;max-width:24ch}
-.faq-side .btn{margin-top:28px}
-#amostras{padding-top:clamp(40px,5vw,80px)}
-.cards{width:100%}
-.card{position:relative;margin-top:-28px}
-.card:first-child{margin-top:0}
-.card .tab{width:220px;height:40px;display:flex;align-items:center;padding-left:24px;font-size:var(--step-small);font-weight:500;clip-path:polygon(0 0,88% 0,100% 100%,0 100%)}
-.card:nth-child(1) .tab,.card:nth-child(1) .body{background:var(--t-pink)}
-.card:nth-child(2) .tab,.card:nth-child(2) .body{background:var(--t-mint)}
-.card:nth-child(3) .tab,.card:nth-child(3) .body{background:var(--t-butter)}
-.card:nth-child(4) .tab,.card:nth-child(4) .body{background:var(--t-pist)}
-.card:nth-child(5) .tab,.card:nth-child(5) .body{background:var(--t-pink)}
-.card:nth-child(6) .tab,.card:nth-child(6) .body{background:var(--t-mint)}
-.card:nth-child(2) .tab{margin-left:clamp(0px,10vw,150px)}
-.card:nth-child(3) .tab{margin-left:clamp(0px,20vw,300px)}
-.card:nth-child(4) .tab{margin-left:clamp(0px,30vw,450px)}
-.card:nth-child(5) .tab{margin-left:clamp(0px,20vw,300px)}
-.card:nth-child(6) .tab{margin-left:clamp(0px,10vw,150px)}
-.card .body{padding:0 28px 52px}
-.card button{all:unset;cursor:pointer;display:block;width:100%;font-size:clamp(1.125rem,1rem + .4vw,1.3rem);font-weight:500;padding:18px 0 4px;letter-spacing:-.01em}
-.card button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-.card .ans{max-width:56ch;font-size:var(--step-body);display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--ease)}
-.card .ans > div{overflow:hidden}
-.card.open .ans{grid-template-rows:1fr}
-.card .ans p{padding-top:10px}
+/* dúvidas */
+.faq{padding-block:clamp(44px,6vw,80px);max-width:780px}
+.faq h2{font-size:clamp(1.7rem,1.2rem + 2vw,2.4rem);margin-bottom:18px}
+.faq details{border-bottom:2px solid rgba(36,20,15,.1);padding:16px 0}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";font-weight:800;color:var(--accent)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:10px;color:var(--muted)}
 
-/* fim */
-.final{background:var(--field-1);color:var(--field-1-ink)}
-.final-grid{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,6vw,96px);align-items:center}
-.final h2{font-size:var(--step-head)}
-.final p{font-size:var(--step-lead);line-height:1.35;margin-top:28px;max-width:30ch}
-.final .buy{margin-top:40px}
-.final .fine{color:rgba(248,243,240,.7)}
-.final .ph{aspect-ratio:1;overflow:hidden}
-.final .ph img{width:100%;height:100%;object-fit:cover}
-footer{padding-block:72px 40px}
-.blocks{display:flex;gap:4px;align-items:flex-end;height:30svh;min-height:160px}
-.blocks span{flex:1;display:flex;align-items:flex-end;justify-content:center;font-weight:600;font-size:clamp(2rem,6vw,6rem);letter-spacing:-.05em;color:var(--ink);padding-bottom:.08em;line-height:1}
-.blocks span:nth-child(4n+1){background:var(--t-pink);height:100%}
-.blocks span:nth-child(4n+2){background:var(--t-mint);height:78%}
-.blocks span:nth-child(4n+3){background:var(--t-butter);height:90%}
-.blocks span:nth-child(4n+4){background:var(--t-pist);height:66%}
-.foot{display:grid;grid-template-columns:8fr 4fr;gap:40px;margin-top:56px;font-size:var(--step-small);color:var(--muted)}
-.foot p+p{margin-top:10px}
-.foot a{color:var(--ink)}
+footer{padding-block:28px 110px;font-size:.9rem;color:var(--muted);border-top:1px solid rgba(36,20,15,.1)}
+footer p+p{margin-top:8px}
+footer a{color:var(--ink)}
 
+/* barra fixa no celular */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;box-shadow:0 -6px 24px rgba(36,20,15,.15);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;gap:12px;transform:translateY(110%);transition:transform .3s var(--ease)}
+.sticky.show{transform:none}
+.sticky .p{line-height:1.1;font-weight:800;font-size:1.35rem;color:var(--accent);white-space:nowrap}
+.sticky .p small{display:block;font-size:.78rem;color:var(--muted);font-weight:600}
+.sticky .btn{min-height:54px;padding:12px 14px;font-size:1.05rem;box-shadow:0 4px 0 var(--accent-dark);animation:none}
 
-/* comparação */
-.vs-head{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,80px);align-items:end;margin-bottom:48px}
-.vs-head h2{font-size:var(--step-head);max-width:10ch}
-.vs-head p{font-size:var(--step-lead);line-height:1.4;max-width:40ch}
-.vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.vs-col{padding:clamp(28px,4vw,48px)}
-.vs-col h3{font-size:var(--step-lead);letter-spacing:-.02em;margin-bottom:20px}
-.vs-col ul{list-style:none}
-.vs-col li{padding:10px 0 10px 34px;position:relative;font-size:var(--step-body)}
-.vs-col.free{background:var(--surface);color:var(--muted)}
-.vs-col.free li::before{content:"✕";position:absolute;left:0;font-weight:600;color:var(--muted)}
-.vs-col.paid{background:var(--t-pink)}
-.vs-col.paid li::before{content:"✓";position:absolute;left:0;font-weight:600;color:var(--accent)}
-.vs-col .btn{margin-top:28px}
-s{color:var(--muted);font-weight:400}
-.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:40px}
-.quotes blockquote{background:rgba(255,255,255,.14);padding:24px}
-.quotes p{font-size:var(--step-lead);line-height:1.35}
-.quotes cite{display:block;margin-top:12px;font-style:normal;font-size:var(--step-small);opacity:.85}
-.guarantee{margin-top:24px;background:var(--t-mint);padding:20px 24px;font-size:var(--step-body);max-width:56ch}
-.guarantee b{font-weight:600}
-@media (max-width:860px){.vs-head,.vs-grid,.quotes{grid-template-columns:1fr}}
-
-/* entradas */
-.rise{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
-.rise.in{opacity:1;transform:none}
-.no-js .rise{opacity:1;transform:none}
-
-/* celular */
 @media (max-width:860px){
-  .bar nav a:not(:last-child){display:none}
-  .hero{grid-template-columns:1fr;min-height:0}
-  .hero-l{padding-bottom:40px}
-  .hero-l .copy{margin-top:20px}
-  .hero h1{font-size:10.5vw}
-  .hero .sub{font-size:1.125rem;margin-top:24px}
-  .hero .buy{margin-top:28px}
-  .btn{width:100%}
-  .hero-r{height:118vw}
-  .mosaic{grid-template-columns:repeat(2,1fr);width:100%;grid-auto-rows:auto}
-  .mosaic .tile{aspect-ratio:3/4}
-  .mosaic .tile:nth-child(2){margin-top:48px}
-  .mosaic .tile.big{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
-  .faq,.spec-head,.quiz-grid,.proof-top,.who,.price-grid,.final-grid,.foot{grid-template-columns:1fr}
-  .specimens{grid-template-columns:repeat(2,1fr);gap:10px}
-  .spec.big{grid-column:span 2;grid-row:auto}
-  .spec.big .pic{aspect-ratio:4/3;height:auto}
-  .spec figcaption{flex-direction:column;gap:2px}
-  .spec figcaption span{text-align:left}
-  .result ul{columns:1}
-  .items{grid-template-columns:1fr}
-  .item{grid-template-columns:56px 1fr;gap:16px}
-  .item img{width:56px;height:56px}
-  .posts{grid-template-columns:1fr 1fr;gap:10px}.posts figure:nth-child(2n){margin-top:32px}
-  .who .facts{grid-template-columns:1fr 1fr 1fr;gap:14px}
-  .card .tab{width:150px}
-  .card:nth-child(n) .tab{margin-left:calc((var(--i,0)) * 40px)}
-  .card:nth-child(2){--i:1}.card:nth-child(3){--i:2}.card:nth-child(4){--i:3}.card:nth-child(5){--i:2}.card:nth-child(6){--i:1}
-  .card .body{padding:0 20px 44px}
-  .blocks{height:20svh;min-height:110px}
-  .blocks span{font-size:9vw}
-  .sticky-buy{display:flex}
+  .hero{grid-template-columns:1fr;gap:18px;padding-top:18px}
+  .hero-copy,.cta-block,.hero-img{grid-column:1;grid-row:auto}
+  .hero-img{order:2;aspect-ratio:16/9}
+  .hero .sub{margin-top:12px}
+  .price{margin:4px 0 12px}
+  .hero-copy{order:1}
+  .hero .cta-block{order:3}
+  .list,.quotes{grid-template-columns:1fr}
+  .posts{grid-template-columns:1fr 1fr}
+  .guar-box{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .guar p{margin-inline:auto}
+  .math .row{grid-template-columns:1fr;gap:10px}
+  .sticky{display:flex}
 }
-.sticky-buy{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;transform:translateY(140%);transition:transform .35s var(--ease)}
-.sticky-buy.show{transform:none}
-.sticky-buy .btn{width:100%;box-shadow:0 10px 30px rgba(43,26,20,.28)} /* taste-skill-ignore: barra fixa flutuante */
-@media (prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important}
-  .rise{opacity:1;transform:none}
-  html{scroll-behavior:auto}
-}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
-<body class="no-js">
+<body>
 
-<div class="hero">
-  <div class="hero-l">
-    <div class="bar">
-      <a class="mark" href="#">Feito em Casa</a>
-      <nav aria-label="Seções">
-        <a href="#dentro">O que vem</a>
-        <a href="#alunas">Alunas</a>
-        <a href="#preco">Preço</a>
-      </nav>
-    </div>
-    <div class="copy">
-      <h1>Chega de recheio que desanda</h1>
-      <p class="sub">90 recheios testados pela confeiteira Marrara Bortoloti, com medida exata e o ponto explicado, para você acertar sem ficar testando.</p>
-      <div class="buy">
-        <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Quero os 90 recheios por R$49,90</a>
-        <p class="price-line"><s>R$69,90</s> <b>R$49,90 à vista no Pix</b> ou 7x de R$8,16</p>
-        <p class="fine">Menos de R$0,56 por receita · acesso na hora · 7 dias de garantia</p>
-      </div>
-    </div>
+<div class="strip">Natal é dia 25 · <b>recheios de fim de ano</b> e Mini Torta de Natal já vêm no e-book</div>
+
+<header class="wrap hero">
+  <div class="hero-copy">
+    <h1>Chega de recheio que <mark>escorre e desanda</mark></h1>
+    <p class="sub">90 recheios com medida exata e o ponto explicado, da confeiteira Marrara Bortoloti. É só seguir a receita.</p>
   </div>
-  <div class="hero-r">
-    <div class="mosaic" aria-hidden="true">
-      <figure class="tile big shutter"><img src="img/colheres.jpg" alt="" width="1280" height="960"></figure>
-      <figure class="tile pink"><img src="img/r-frutas.jpg" alt="" width="800" height="1037"></figure>
-      <figure class="tile mint"><img src="img/r-doce.jpg" alt="" width="800" height="1107"></figure>
-      <figure class="tile butter"><img src="img/r-branco.jpg" alt="" width="800" height="1067"></figure>
-      <figure class="tile pist"><img src="img/r-cookies.jpg" alt="" width="800" height="1067"></figure>
-      <figure class="tile pink"><img src="img/r-mousse.jpg" alt="" width="800" height="852"></figure>
-      <figure class="tile mint"><img src="img/r-trufado.jpg" alt="" width="800" height="1067"></figure>
-    </div>
+  <div class="hero-img">
+    <img src="img/colheres.jpg" alt="Confeiteira mostrando quatro colheres com recheios diferentes" width="1280" height="960" fetchpriority="high">
+    <div class="badge"><span class="stars">★★★★★</span> 4,7 na Hotmart<small>441 avaliações</small></div>
   </div>
-</div>
+  <div class="cta-block">
+    <div class="price">
+      <span class="old">De R$69,90</span>
+      <span class="new">R$49,90</span>
+      <span class="inst">ou 7x de R$8,16 · Pix, cartão ou boleto</span>
+    </div>
+    <a class="btn cta" id="cta-top" href="https://go.hotmart.com/C108816863F?ap=9784">Quero meus 90 recheios →</a>
+    <div class="trust"><span>Acesso na hora no e-mail</span><span>7 dias de garantia</span><span>Pagamento seguro Hotmart</span></div>
+  </div>
+</header>
 
 <main>
 
-<section class="frame vs" id="youtube">
-  <div class="vs-head rise">
-    <h2>Receita grátis sai cara</h2>
-    <p>No YouTube tem receita de graça. Mas cada vídeo usa uma medida, quase ninguém explica o ponto, e um recheio que desanda joga no lixo leite condensado, creme de leite e chocolate: facilmente uns R$30 numa tentativa errada.</p>
-  </div>
-  <div class="vs-grid">
-    <div class="vs-col free rise">
-      <h3>Vídeo solto na internet</h3>
-      <ul>
-        <li>Uma receita de cada lugar, cada uma num padrão</li>
-        <li>Ponto "no olho", difícil de repetir</li>
-        <li>Achar, assistir e anotar a cada bolo</li>
-        <li>Errou? Joga fora e compra tudo de novo</li>
-      </ul>
-    </div>
-    <div class="vs-col paid rise">
-      <h3>E-book Recheios 2.0</h3>
-      <ul>
-        <li>90 recheios no mesmo padrão, com a medida de cada ingrediente</li>
-        <li>Ponto explicado, com vídeo-aulas mostrando</li>
-        <li>Tudo num lugar só: no celular, no computador ou impresso</li>
-        <li>R$49,90 uma vez, menos que dois recheios errados</li>
-      </ul>
-      <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Quero parar de errar por R$49,90</a>
+<section class="math">
+  <div class="wrap">
+    <h2>Um recheio que desanda joga no lixo <em>uns R$30</em> de ingredientes</h2>
+    <p>Leite condensado, creme de leite, chocolate... e ainda estraga o bolo. O e-book inteiro sai por menos que dois recheios perdidos.</p>
+    <div class="row">
+      <div class="box"><b>R$60</b><span>dois recheios errados</span></div>
+      <div class="vs">×</div>
+      <div class="box good"><b>R$49,90</b><span>90 recheios certos, para sempre</span></div>
     </div>
   </div>
 </section>
 
-<section class="frame" id="amostras">
-  <div class="spec-head rise">
-    <h2>Recheio no ponto certo</h2>
-    <p>Recheio que escorre, desanda ou fica doce demais estraga o bolo inteiro. No e-book, cada receita vem com a quantidade de cada ingrediente e o ponto certo. São recheios de batedeira, de liquidificador e opções sem fogo.</p>
-  </div>
-  <div class="specimens">
-    <figure class="spec big rise"><div class="pic" style="background:var(--t-butter)"><img src="img/r-ganache.jpg" alt="Tigela com recheio cremoso de chocolate" width="800" height="1067" loading="lazy"></div><figcaption><b>Cremoso de chocolate</b><span>para rechear e cobrir</span></figcaption></figure>
-    <figure class="spec rise"><div class="pic" style="background:var(--t-pink)"><img src="img/r-frutas.jpg" alt="Recheio rosado de frutas vermelhas com espátula rosa" width="800" height="1037" loading="lazy"></div><figcaption><b>Frutas vermelhas</b><span>cor e sabor de fruta</span></figcaption></figure>
-    <figure class="spec rise"><div class="pic" style="background:var(--t-mint)"><img src="img/r-doce.jpg" alt="Recheio de doce de leite com espátula azul" width="800" height="1107" loading="lazy"></div><figcaption><b>Doce de leite</b><span>clássico de aniversário</span></figcaption></figure>
-    <figure class="spec rise"><div class="pic" style="background:var(--t-pist)"><img src="img/r-cookies.jpg" alt="Recheio branco com pedaços de biscoito escuro" width="800" height="1067" loading="lazy"></div><figcaption><b>Com biscoito</b><span>crocante por dentro</span></figcaption></figure>
-    <figure class="spec rise"><div class="pic" style="background:var(--t-butter)"><img src="img/r-trufado.jpg" alt="Recheio claro trufado com pedaços de chocolate" width="800" height="1067" loading="lazy"></div><figcaption><b>Trufado</b><span>com pedaços de chocolate</span></figcaption></figure>
-    <figure class="spec rise"><div class="pic" style="background:var(--t-mint)"><img src="img/r-mousse.jpg" alt="Mousse de chocolate na tigela com colher de pau" width="800" height="852" loading="lazy"></div><figcaption><b>Mousse</b><span>leve e aerado</span></figcaption></figure>
-    <figure class="spec rise"><div class="pic" style="background:var(--t-pink)"><img src="img/r-ninho.jpg" alt="Recheio branco cremoso batido na batedeira" width="800" height="903" loading="lazy"></div><figcaption><b>Creme branco</b><span>feito na batedeira</span></figcaption></figure>
-    <figure class="spec rise"><div class="pic" style="background:var(--t-pist)"><img src="img/r-crocante.jpg" alt="Crocante caramelizado em pedaços" width="800" height="754" loading="lazy"></div><figcaption><b>Crocante</b><span>para dar textura</span></figcaption></figure>
-  </div>
-</section>
-
-<section class="quiz" id="escolha">
-  <div class="frame quiz-grid">
-    <div class="rise">
-      <h2>Qual bolo você vai fazer?</h2>
-      <p class="lead">Escolha a ocasião e veja recheios do e-book que combinam com ela.</p>
-    </div>
-    <div class="rise">
-      <div class="chips" role="group" aria-label="Escolha a ocasião">
-        <button class="chip" type="button" data-k="natal" aria-pressed="true">Natal e Ano Novo</button>
-        <button class="chip" type="button" data-k="festa" aria-pressed="false">Festa de criança</button>
-        <button class="chip" type="button" data-k="encomenda" aria-pressed="false">Encomenda</button>
-        <button class="chip" type="button" data-k="choco" aria-pressed="false">Para quem ama chocolate</button>
-        <button class="chip" type="button" data-k="fruta" aria-pressed="false">Com fruta</button>
-        <button class="chip" type="button" data-k="rapido" aria-pressed="false">Rápido e sem fogo</button>
-        <button class="chip" type="button" data-k="leve" aria-pressed="false">Sem lactose ou leve</button>
-      </div>
-      <div class="result" aria-live="polite">
-        <h3 id="res-t">Para a ceia e as tortas de fim de ano</h3>
-        <ul id="res-l">
-          <li>Mousse Ferrero Rocher</li><li>Mousse Raffaello</li><li>Recheio de ameixa</li><li>Recheio de uvas passas</li>
-          <li>Camafeu de nozes</li><li>Estrogonofe de nozes</li><li>Floresta Negra</li><li>Mini Torta de Natal (bônus)</li>
-        </ul>
-        <p class="note">Nomes tirados do índice do e-book.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="frame" id="dentro">
-  <div class="menu-head rise"><h2>O que vem no e-book</h2><span>90 recheios + bônus</span></div>
-  <ul class="items">
-    <li class="item rise"><img src="img/r-frutas.jpg" alt="" width="72" height="72" loading="lazy"><div><div class="row"><b>Apostila Recheios 2.0</b><span class="tag">principal</span></div><p>Brigadeiro de batedeira e de liquidificador, Ninho profissional, Ninho trufado, Laka fácil, mousses de chocolate, morango e Ferrero Rocher, Prestígio sem fogo e mais.</p></div></li>
-    <li class="item rise"><img src="img/r-trufado.jpg" alt="" width="72" height="72" loading="lazy"><div><div class="row"><b>Apostila Recheios de Sucesso</b><span class="tag">incluída</span></div><p>Recheio base, Sonho de Valsa, Diamante Negro, 4 leites, creme patissière, cappuccino, pistache, churros, Floresta Branca e Negra, trufado de paçoca e muitos outros.</p></div></li>
-    <li class="item rise"><img src="img/r-ninho.jpg" alt="" width="72" height="72" loading="lazy"><div><div class="row"><b>Tudo sobre Chantilly e Chantininho</b><span class="tag">bônus</span></div><p>Como guardar e colorir, chantininho estabilizado, buttercream e chantilly de chocolate, para cobrir e decorar.</p></div></li>
-    <li class="item rise"><img src="img/bolo-camadas.jpg" alt="" width="72" height="72" loading="lazy"><div><div class="row"><b>Apostila de Mini Tortas</b><span class="tag">bônus</span></div><p>Massas de chocolate, branca e pão de ló, cinco recheios e mini tortas para Natal, aniversário, Dia das Crianças e mesversário.</p></div></li>
-    <li class="item rise"><img src="img/r-mousse.jpg" alt="" width="72" height="72" loading="lazy"><div><div class="row"><b>Vídeo-aulas do Festival de Recheios</b><span class="tag">bônus</span></div><p>Aulas da Marrara mostrando o preparo e o ponto dos recheios, para ver no celular.</p></div></li>
-    <li class="item rise"><img src="img/r-doce.jpg" alt="" width="72" height="72" loading="lazy"><div><div class="row"><b>Opções sem lactose</b><span class="tag">incluídas</span></div><p>Creme de confeiteiro zero lactose e receitas para quem precisa evitar leite ou quer algo mais leve.</p></div></li>
+<section class="wrap get">
+  <h2>O que chega no seu e&#8209;mail</h2>
+  <p class="lead">Tudo por R$49,90, pagando uma vez só.</p>
+  <ul class="list">
+    <li><div><b>Apostila Recheios 2.0</b><span>Brigadeiro de batedeira, Ninho trufado, Laka, mousses, Prestígio sem fogo e muito mais.</span></div></li>
+    <li><div><b>Apostila Recheios de Sucesso</b><span>Recheio base, Sonho de Valsa, 4 leites, pistache, Floresta Negra, cappuccino...</span></div></li>
+    <li><div><b>Vídeo-aulas do Festival de Recheios <span class="tag">bônus</span></b><span>A Marrara mostrando o preparo e o ponto certo, para ver no celular.</span></div></li>
+    <li><div><b>Mini Tortas <span class="tag">bônus</span></b><span>Massas, recheios e a Mini Torta de Natal.</span></div></li>
+    <li><div><b>Chantilly e Chantininho <span class="tag">bônus</span></b><span>Para cobrir e decorar, com chantininho estabilizado.</span></div></li>
+    <li><div><b>Opções sem lactose e sem fogo</b><span>Recheios de liquidificador e receitas para quem precisa evitar leite.</span></div></li>
   </ul>
-  <p class="recipe-wall rise"><span>Brigadeiro de batedeira</span> · <span>Cream cheese</span> · <span>Coco com abacaxi</span> · <span>Oreo</span> · <span>Doce de leite com coco queimado</span> · <span>Ganache em ponto de bico</span> · <span>Limão mais fácil do mundo</span> · <span>Maracujá sem fogo</span> · <span>Marshmallow</span> · <span>Moça cremosa</span> · <span>Mousse de Danette</span> · <span>Merengue</span> · <span>Sensação</span> · <span>Trufado crocante</span> · <span>Trufado na batedeira</span> · <span>Brigadeiro de Nutella</span> · <span>Ovomaltine</span> · <span>Bicho de pé</span> · <span>Cheesecake de morango</span> · <span>Creme alpino</span> · <span>Beijinho</span> · <span>Prestígio gourmet</span></p>
+  <div class="center">
+    <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Quero meus 90 recheios →</a>
+    <div class="trust"><span>R$49,90 ou 7x de R$8,16</span><span>7 dias de garantia</span></div>
+  </div>
 </section>
 
-<section class="proof" id="alunas">
-  <div class="frame">
-    <div class="proof-top rise">
-      <h2>Bolos de quem já fez</h2>
-      <p class="stat">Na Hotmart, o e-book tem <b>nota 4,7 de 5 em 441 avaliações</b>. Abaixo, publicações de alunas no grupo da Marrara mostrando os bolos com os recheios dela.</p>
-    </div>
-    <div class="quotes rise">
-      <blockquote><p>"Nunca havia feito bolos assim... ficou perfeito seguindo as dicas da Marrara."</p><cite>Priscila, aluna</cite></blockquote>
-      <blockquote><p>"Sempre tive medo de fazer e cair, mas com suas dicas o recheio fica perfeito."</p><cite>Nina, aluna</cite></blockquote>
-      <blockquote><p>"Fiz com o recheio base da Marrara, ficou maravilhoso!"</p><cite>Maria das Graças, aluna</cite></blockquote>
+<section class="proof">
+  <div class="wrap">
+    <h2>Quem fez, aprovou</h2>
+    <p class="lead"><span class="stars">★★★★★</span> Nota 4,7 de 5 em 441 avaliações na Hotmart</p>
+    <div class="quotes">
+      <blockquote><span class="stars">★★★★★</span><p>"Nunca havia feito bolos assim... ficou perfeito seguindo as dicas da Marrara."</p><cite>Priscila, aluna</cite></blockquote>
+      <blockquote><span class="stars">★★★★★</span><p>"Sempre tive medo de fazer e cair, mas com suas dicas o recheio fica perfeito."</p><cite>Nina, aluna</cite></blockquote>
+      <blockquote><span class="stars">★★★★★</span><p>"Fiz com o recheio base da Marrara, ficou maravilhoso!"</p><cite>Maria das Graças, aluna</cite></blockquote>
     </div>
     <div class="posts">
-      <figure><img src="img/aluna6.jpg" alt="Publicação de aluna: bolo com recheio de brigadeiro de Ninho e morangos" width="900" height="1100" loading="lazy"></figure>
-      <figure><img src="img/aluna7.jpg" alt="Publicação de aluna: naked cake com recheio de leite Ninho" width="762" height="1280" loading="lazy"></figure>
-      <figure><img src="img/aluna8.jpg" alt="Publicação de aluna: bolo com recheio creme de chocolate com café" width="900" height="1218" loading="lazy"></figure>
-      <figure><img src="img/aluna9.jpg" alt="Publicação de aluna: bolo feito com o recheio base da Marrara" width="900" height="1222" loading="lazy"></figure>
-      <figure><img src="img/aluna13.jpg" alt="Publicação de aluna: bolo de aniversário com recheio de Ninho com Laka" width="900" height="1265" loading="lazy"></figure>
-      <figure><img src="img/aluna5.jpg" alt="Publicação de aluna: bolos red velvet com recheio 4 leites" width="900" height="1277" loading="lazy"></figure>
-      <figure><img src="img/aluna15.jpg" alt="Publicação de aluna: bolo com recheio de Ninho" width="900" height="1240" loading="lazy"></figure>
-      <figure><img src="img/aluna11.jpg" alt="Publicação de aluna: bolo com recheio de Ninho com brigadeiro" width="841" height="1280" loading="lazy"></figure>
+      <figure><img src="img/aluna6.jpg" alt="Bolo de aluna com recheio de brigadeiro de Ninho e morangos" width="900" height="1100" loading="lazy"></figure>
+      <figure><img src="img/aluna7.jpg" alt="Naked cake de aluna com recheio de leite Ninho" width="762" height="1280" loading="lazy"></figure>
+      <figure><img src="img/aluna13.jpg" alt="Bolo de aniversário de aluna com recheio de Ninho com Laka" width="900" height="1265" loading="lazy"></figure>
+      <figure><img src="img/aluna5.jpg" alt="Bolos red velvet de aluna com recheio 4 leites" width="900" height="1277" loading="lazy"></figure>
     </div>
-    <p class="cap">Publicações do grupo de alunas, enviadas pela produtora como material de divulgação.</p>
+    <p class="cap">Publicações do grupo de alunas, cedidas pela produtora como material de divulgação.</p>
   </div>
 </section>
 
-<section class="frame">
-  <div class="who">
-    <div class="ph rise"><video src="img/preparo.mp4" poster="img/preparo.jpg" muted autoplay loop playsinline preload="metadata" width="540" height="540" aria-label="Marrara Bortoloti preparando recheios na batedeira"></video></div>
-    <div class="rise">
-      <h2>Quem criou as receitas</h2>
-      <p>Marrara Bortoloti é confeiteira e ensina na Hotmart desde 2017. Ela grava as aulas na própria cozinha e é conhecida pelos recheios firmes, que seguram o bolo sem vazar.</p>
-      <p>Nós, do Feito em Casa, indicamos o e-book dela. A compra é feita direto na Hotmart, com o nome da Marrara na tela de pagamento.</p>
-      <div class="facts">
-        <div><b>90</b><span>recheios</span></div>
-        <div><b>4,7</b><span>nota na Hotmart</span></div>
-        <div><b>441</b><span>avaliações</span></div>
-      </div>
+<section class="wrap guar">
+  <div class="guar-box">
+    <div class="seal"><div><b>7</b><span>dias de<br>garantia</span></div></div>
+    <div>
+      <h2>Risco zero para você</h2>
+      <p>Compre, faça os recheios e veja com os seus olhos. Se não gostar, peça o reembolso na própria Hotmart em até 7 dias e receba <b>100% do dinheiro de volta</b>. Sem pergunta.</p>
     </div>
-  </div>
-</section>
-
-<section class="pricing" id="preco">
-  <div class="frame price-grid">
-    <div class="rise">
-      <h2>Quanto custa</h2>
-      <div class="ph"><img src="img/capa.jpg" alt="Capa do curso de recheios da Marrara Bortoloti" width="900" height="900" loading="lazy"></div>
-    </div>
-    <div class="rise">
-      <div class="group">
-        <h3>O que você leva</h3>
-        <div class="line"><div><b>Apostila Recheios 2.0</b><small>Receitas com ingredientes e modo de preparo</small></div><span class="v">incluída</span></div>
-        <div class="line"><div><b>Apostila Recheios de Sucesso</b><small>Completa os 90 recheios</small></div><span class="v">incluída</span></div>
-        <div class="line"><div><b>Chantilly e Chantininho</b><small>Cobertura e decoração</small></div><span class="v">bônus</span></div>
-        <div class="line"><div><b>Mini Tortas</b><small>Com a Mini Torta de Natal</small></div><span class="v">bônus</span></div>
-        <div class="line"><div><b>Vídeo-aulas do Festival</b><small>Preparo e ponto mostrados em vídeo</small></div><span class="v">bônus</span></div>
-      </div>
-      <div class="group">
-        <h3>Como pagar</h3>
-        <div class="line"><div><b>À vista no Pix ou no cartão</b><small>O acesso chega no seu e-mail, pela Hotmart</small></div><span class="v">R$49,90</span></div>
-        <div class="line"><div><b>Parcelado no cartão</b><small>Também aceita boleto e PayPal</small></div><span class="v">7x R$8,16</span></div>
-      </div>
-      <p class="total">De <s>R$69,90</s> por <b>R$49,90</b> à vista</p>
-      <div class="buy">
-        <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Comprar o e-book por R$49,90</a>
-        <div class="guarantee">
-          <b>Risco zero: 7 dias de garantia.</b> Comprou, testou e não gostou? Pede o reembolso direto na Hotmart dentro de 7 dias e recebe todo o dinheiro de volta.
-        </div>
-        <p class="pay">O Natal é dia 25: comprando agora, dá tempo de testar os recheios antes da ceia.</p>
-        <p class="pay">Na tela de pagamento aparece «E-book Recheios 2.0 – Marrara Bortoloti». Lá você também pode, se quiser, adicionar outros e-books dela com desconto. Não é obrigatório.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="frame faq" id="duvidas">
-  <div class="faq-side rise"><h2>Dúvidas</h2><p>Se o e-book não for para você, a garantia de 7 dias devolve todo o dinheiro. O risco fica com a gente, não com você.</p><a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Quero os 90 recheios</a></div>
-  <div class="cards rise">
-    <div class="card open"><div class="tab">Acesso</div><div class="body"><button aria-expanded="true" aria-controls="a1" id="q1">Como eu recebo o e-book?</button><div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p>Assim que o pagamento é aprovado, a Hotmart manda o acesso para o e-mail que você colocou na compra. No Pix e no cartão costuma ser na hora. Dá para ler no celular, no computador ou imprimir.</p></div></div></div></div>
-    <div class="card"><div class="tab">Iniciante</div><div class="body"><button aria-expanded="false" aria-controls="a2" id="q2">Serve para quem está começando?</button><div class="ans" id="a2" role="region" aria-labelledby="q2"><div><p>Sim. Tem recheios bem simples, como os de liquidificador e os sem fogo, e outros mais elaborados para quando você pegar prática. As vídeo-aulas mostram o ponto certo.</p></div></div></div></div>
-    <div class="card"><div class="tab">Garantia</div><div class="body"><button aria-expanded="false" aria-controls="a3" id="q3">E se eu não gostar?</button><div class="ans" id="a3" role="region" aria-labelledby="q3"><div><p>Você tem 7 dias de garantia. Se não for para você, pede o reembolso na própria Hotmart dentro desse prazo e recebe o dinheiro de volta.</p></div></div></div></div>
-    <div class="card"><div class="tab">Pagamento</div><div class="body"><button aria-expanded="false" aria-controls="a4" id="q4">Posso pagar no Pix?</button><div class="ans" id="a4" role="region" aria-labelledby="q4"><div><p>Pode. A tela de pagamento da Hotmart aceita Pix, cartão de crédito (em até 7x), boleto e PayPal. O preço à vista é R$49,90.</p></div></div></div></div>
-    <div class="card"><div class="tab">Natal</div><div class="body"><button aria-expanded="false" aria-controls="a5" id="q5">Tem receita para o fim de ano?</button><div class="ans" id="a5" role="region" aria-labelledby="q5"><div><p>Tem. Recheios de ameixa, uvas passas, nozes, Ferrero Rocher, Raffaello e Floresta Negra, e no bônus de Mini Tortas vem uma Mini Torta de Natal.</p></div></div></div></div>
-    <div class="card"><div class="tab">Quem somos</div><div class="body"><button aria-expanded="false" aria-controls="a6" id="q6">Vocês são a Marrara?</button><div class="ans" id="a6" role="region" aria-labelledby="q6"><div><p>Não. Somos o Feito em Casa, uma página que indica receitas e cursos de culinária. Recebemos uma comissão da Hotmart quando você compra pelo nosso link, sem custo a mais para você. O e-book e o suporte são da Marrara Bortoloti.</p></div></div></div></div>
   </div>
 </section>
 
 <section class="final">
-  <div class="frame final-grid">
-    <div class="rise">
-      <h2>Seu próximo recheio no ponto</h2>
-      <p>90 recheios, os bônus e as vídeo-aulas por R$49,90, menos do que se joga fora em dois recheios errados. E com 7 dias para pedir o dinheiro de volta.</p>
-      <div class="buy">
-        <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Garantir meus 90 recheios</a>
-        <p class="fine">Pix, cartão em até 7x, boleto ou PayPal · pagamento seguro na Hotmart</p>
-      </div>
+  <div class="wrap">
+    <h2>Seu próximo bolo com recheio no ponto</h2>
+    <div class="price">
+      <span class="old">De R$69,90</span>
+      <span class="new">R$49,90</span>
+      <span class="inst">ou 7x de R$8,16 · menos de R$0,56 por receita</span>
     </div>
-    <div class="ph rise"><img src="img/hero.jpg" alt="Marrara com quatro colheres de recheios diferentes" width="1280" height="960" loading="lazy"></div>
+    <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Quero meus 90 recheios →</a>
+    <div class="trust"><span>Acesso na hora</span><span>7 dias de garantia</span><span>Pix, cartão ou boleto</span></div>
   </div>
+</section>
+
+<section class="wrap faq">
+  <h2>Dúvidas rápidas</h2>
+  <details><summary>Como eu recebo?</summary><p>Assim que o pagamento é aprovado, a Hotmart manda o acesso para o seu e-mail. No Pix e no cartão costuma ser na hora. Dá para ler no celular, no computador ou imprimir.</p></details>
+  <details><summary>Serve para quem está começando?</summary><p>Sim. Tem recheios bem simples, de liquidificador e sem fogo, e as vídeo-aulas mostram o ponto certo.</p></details>
+  <details><summary>Tem receita para o Natal?</summary><p>Tem: ameixa, uvas passas, nozes, Ferrero Rocher, Raffaello, Floresta Negra e a Mini Torta de Natal no bônus.</p></details>
+  <details><summary>Vocês são a Marrara?</summary><p>Não. Somos o Feito em Casa, uma página que indica receitas e cursos. Recebemos uma comissão da Hotmart quando você compra pelo nosso link, sem custo a mais para você. O e-book e o suporte são da Marrara Bortoloti.</p></details>
+  <details><summary>O que aparece na tela de pagamento?</summary><p>«E-book Recheios 2.0 – Marrara Bortoloti», na Hotmart. Lá você pode, se quiser, adicionar outros e-books dela com desconto. Não é obrigatório.</p></details>
 </section>
 
 </main>
 
-<footer class="frame">
-  <div class="blocks" aria-hidden="true"><span>F</span><span>e</span><span>i</span><span>t</span><span>o</span><span>e</span><span>m</span><span>C</span><span>a</span><span>s</span><span>a</span></div>
-  <div class="foot">
-    <div>
-      <p><b style="color:var(--ink);font-weight:600">Feito em Casa</b> é uma página independente de indicação (afiliado Hotmart). Não somos a Marrara Bortoloti nem a Hotmart. Fotos e receitas: Marrara Bortoloti, cedidas como material de divulgação.</p>
-      <p>Este site não faz parte do Facebook nem do Instagram e não é endossado pela Meta.</p>
-    </div>
-    <div>
-      <p><a href="privacidade.html">Política de privacidade</a></p>
-      <p><a href="termos.html">Termos de uso</a></p>
-      <p>Instagram: @tallerhechoencasa</p>
-    </div>
-  </div>
+<footer class="wrap">
+  <p><b style="color:var(--ink)">Feito em Casa</b> é uma página independente de indicação (afiliado Hotmart). Não somos a Marrara Bortoloti nem a Hotmart. Fotos e receitas: Marrara Bortoloti, cedidas como material de divulgação.</p>
+  <p>Este site não faz parte do Facebook nem do Instagram e não é endossado pela Meta.</p>
+  <p><a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a> · Instagram: @tallerhechoencasa</p>
 </footer>
 
-<div class="sticky-buy" id="sb"><a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Quero os 90 recheios · R$49,90</a></div>
+<div class="sticky" id="sb">
+  <div class="p">R$49,90<small>ou 7x R$8,16</small></div>
+  <a class="btn cta" href="https://go.hotmart.com/C108816863F?ap=9784">Quero agora →</a>
+</div>
 
 <script>
-  document.body.classList.remove('no-js');
-  // entradas em cascata
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) { const sib = [...e.target.parentElement.children].filter(n => n.classList.contains('rise'));
-      e.target.style.transitionDelay = (Math.max(0, sib.indexOf(e.target)) % 6) * 75 + 'ms'; e.target.classList.add('in'); io.unobserve(e.target); }
-  }), { rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('.rise').forEach(el => io.observe(el));
-
-  // escolha da ocasião (nomes do índice do e-book)
-  const R = {
-    natal:['Para a ceia e as tortas de fim de ano',['Mousse Ferrero Rocher','Mousse Raffaello','Recheio de ameixa','Recheio de uvas passas','Camafeu de nozes','Estrogonofe de nozes','Floresta Negra','Mini Torta de Natal (bônus)']],
-    festa:['Para bolo de aniversário infantil',['Brigadeiro de batedeira','Ninho profissional','Ninho trufado','Brigadeiro de morango','Ovomaltine','Oreo','Laka fácil','Mini Torta de Dia das Crianças (bônus)']],
-    encomenda:['Os que mais aparecem em encomenda',['Recheio base','Ninho com chocolate','4 leites','Doce de leite trufado','Sonho de Valsa','Prestígio gourmet','Ganache em ponto de bico','Chantininho estabilizado (bônus)']],
-    choco:['Para quem ama chocolate',['Mousse de chocolate','Diamante Negro','Brigadeiro de Nutella','Buttercream de Nutella','Trufado crocante','Trufado na batedeira','Pudim de chocolate','Creme de chocolate com café']],
-    fruta:['Com fruta, mais leve na boca',['Mousse de morango','Morango prático e rápido','Maracujá fácil e sem fogo','Brigadeiro de maracujá','Coco com abacaxi divino','Limão mais fácil do mundo','Cheesecake de morango','Ganache de morango']],
-    rapido:['Para quando o tempo está curto',['Brigadeiro de liquidificador','Chocolate fácil','Maracujá fácil e sem fogo','Prestígio fácil e sem fogo','Limão mais fácil do mundo','Morango prático e rápido','Laka fácil','Trufado na batedeira']],
-    leve:['Sem lactose ou mais leve',['Creme de confeiteiro zero lactose','Recheio de chocolate zero lactose','Brigadeiro sem glúten e sem lactose','Creme base sem glúten e sem lactose','Recheio de creme diet','Recheio de abacaxi diet','Prestígio light','Leite condensado caseiro']]
-  };
-  const chips = document.querySelectorAll('.chip'), rt = document.getElementById('res-t'), rl = document.getElementById('res-l');
-  chips.forEach(c => c.addEventListener('click', () => {
-    chips.forEach(x => x.setAttribute('aria-pressed', x === c ? 'true' : 'false'));
-    const [t, l] = R[c.dataset.k]; rt.textContent = t; rl.innerHTML = l.map(n => '<li>' + n + '</li>').join('');
-    if (window.fbq) fbq('trackCustom', 'EligioInteres', {interes: c.dataset.k});
-  }));
-
-  // perguntas
-  document.querySelectorAll('.card button').forEach(b => b.addEventListener('click', () => {
-    const card = b.closest('.card'), open = card.classList.contains('open');
-    document.querySelectorAll('.card').forEach(c => { c.classList.remove('open'); c.querySelector('button').setAttribute('aria-expanded', 'false'); });
-    if (!open) { card.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
-  }));
-
-  // botão fixo no celular depois do primeiro botão sair da tela
-  const sb = document.getElementById('sb'), first = document.querySelector('.hero .cta');
+  // barra fixa aparece quando o primeiro botão sai da tela
+  const sb = document.getElementById('sb'), first = document.getElementById('cta-top');
   new IntersectionObserver(([e]) => sb.classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < 0)).observe(first);
 
   // clique para pagar (o InitiateCheckout fica por conta da Hotmart)
-  document.querySelectorAll('.cta').forEach(a => a.addEventListener('click', () => { if (window.fbq) { fbq('trackCustom', 'CliqueCheckout'); fbq('track', 'AddToCart', {content_name: 'Recheios 2.0', value: 49.9, currency: 'BRL'}); } }));
+  document.querySelectorAll('.cta').forEach(a => a.addEventListener('click', () => { if (window.fbq) { fbq('trackCustom', 'CliqueCheckout', {versao: 'curta'}); fbq('track', 'AddToCart', {content_name: 'Recheios 2.0', value: 49.9, currency: 'BRL'}); } }));
 
   // repassa UTMs/fbclid e marca a origem da venda no relatório da Hotmart (sck/src)
   const qs = new URLSearchParams(location.search), pass = ['utm_source','utm_medium','utm_campaign','utm_content','fbclid'];
-  const limpa = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9_-]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 60);
-  const sck = limpa(qs.get('utm_content')) || 'organico', src = limpa(qs.get('utm_source')) || 'site';
+  const limpa = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9_-]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 54);
+  const sck = (limpa(qs.get('utm_content')) || 'organico') + '_v3', src = limpa(qs.get('utm_source')) || 'site';
   document.querySelectorAll('.cta').forEach(a => { const u = new URL(a.href); pass.forEach(k => qs.get(k) && u.searchParams.set(k, qs.get(k))); u.searchParams.set('sck', sck); u.searchParams.set('src', src); a.href = u; });
 </script>
 </body>
